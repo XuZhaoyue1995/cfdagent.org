@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CFDAgent, an agent for CFD simulation: a research companion for computational fluid dynamics by Zhaoyue Xu, available as a plugin for Claude and Codex." />
+  <meta name="author" content="Zhaoyue Xu" />
+  <link rel="canonical" href="https://cfdagent.org/" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>CFDAgent</title>
+  <link rel="preload" href="assets/fonts/inter-display-semibold.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="assets/fonts/noto-sans-sc-ui.woff" as="font" type="font/woff" crossorigin />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/cfdagent-icon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="results.js" defer></script>
+  <script src="cover.js" defer></script>
+  <script src="assets/katex/katex.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="utility shell">
+    <span class="site-address">CFDAGENT.ORG</span>
+    <button class="language" type="button" aria-label="切换至中文"><span class="language__active">EN</span><span class="language__divider" aria-hidden="true">/</span><span>中</span></button>
+  </header>
+  <main class="homepage">
+    <section class="cover shell" aria-labelledby="site-title">
+      <figure class="cover-composition">
+        <div class="identity">
+          <img class="app-icon" src="assets/brand/cfdagent-icon.svg" width="72" height="72" alt="" />
+          <h1 id="site-title">CFD<span>Agent</span></h1>
+          <p class="statement">Flow simulation, by conversation.</p>
+        </div>
+        <div class="cover-media"><img class="cover-image" src="assets/results/butterfly-q-glass-nobar.webp" width="2785" height="1642" fetchpriority="high" alt="" /></div>
+        <figcaption class="cover-caption">
+          <p class="cover-title"></p>
+          <div class="colorbar" role="img" aria-label="Color scale: streamwise vorticity, from -5 to 5">
+            <div class="colorbar__scale"><div class="colorbar__bar"></div><div class="colorbar__ticks" aria-hidden="true"><span>−5</span><span>0</span><span>5</span></div></div>
+            <div class="colorbar__label" aria-hidden="true" data-tex="\omega_x c/U_\infty">ω<sub>x</sub>c/U<sub>∞</sub></div>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="about__card">
+          <div class="about__intro">
+            <h2 id="about-title" class="about__title">About</h2>
+            <p class="about__text">CFDAgent is a research companion for CFD, available as a plugin for Claude&nbsp;and&nbsp;Codex.</p>
+          </div>
+          <dl class="about__facts">
+            <div><dt data-i18n="authorLabel">Author</dt><dd><span class="author__zh" lang="zh-CN">许昭越</span><span class="author__en">Zhaoyue Xu</span></dd></div>
+            <div><dt data-i18n="affiliationLabel">Affiliation</dt><dd>Experimental Zoology Group<br /><span data-i18n="university">Wageningen University &amp; Research</span></dd></div>
+            <div><dt data-i18n="emailLabel">Email</dt><dd><a href="mailto:zhaoyue.xu@wur.nl">zhaoyue.xu@wur.nl</a></dd></div>
+          </dl>
+          <ul class="about__links">
+            <li><a data-i18n="github" href="https://github.com/XuZhaoyue1995/CFDAgent">Plugin and source on GitHub</a></li>
+            <li><a data-i18n="paper1" href="https://doi.org/10.1063/5.0294696" title="Physics of Fluids 37, 117124 (2025)">Paper (2025)</a></li>
+            <li><a data-i18n="paper2" href="https://doi.org/10.1016/j.taml.2026.100734" title="Theoretical and Applied Mechanics Letters 16, 100734 (2026)">Paper (2026)</a></li>
+            <li><a data-i18n="privacy" href="https://github.com/XuZhaoyue1995/CFDAgent/blob/main/PRIVACY.md">Privacy</a></li>
+            <li><a data-i18n="terms" href="https://github.com/XuZhaoyue1995/CFDAgent/blob/main/TERMS.md">Terms of use</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span class="footer__brand"><img src="assets/brand/cfdagent-icon.svg" width="22" height="22" alt="" />CFDAgent</span><span>© 2026 ZHAOYUE XU · CFDAGENT.ORG</span></footer>
+</body>
+</html>
